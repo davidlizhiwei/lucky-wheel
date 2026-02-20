@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幸运大转盘</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🎉 幸运大转盘 🎉</h1>
+
+        <div class="wheel-container">
+            <div class="wheel-wrapper">
+                <canvas id="wheel" width="500" height="500"></canvas>
+                <div class="pointer"></div>
+            </div>
+
+            <button id="spinBtn" class="spin-button">开始抽奖</button>
+        </div>
+
+        <div id="result" class="result"></div>
+
+        <div class="settings">
+            <h3>🎁 奖品设置</h3>
+            <div id="prizesList" class="prizes-list"></div>
+            <button id="addPrizeBtn" class="add-btn">+ 添加奖品</button>
+            <button id="resetBtn" class="reset-btn">重置默认</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
